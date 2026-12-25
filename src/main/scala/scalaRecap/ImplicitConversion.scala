@@ -11,6 +11,7 @@ object ImplicitConversion extends App {
     def greet = println("Hi I am shyam")
   }
 
+  
   implicit def stringConversion(name: String) = Person(name)
   "name".greet
 
